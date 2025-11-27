@@ -1,0 +1,814 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <link rel="icon" href="img1/logo.png" type="image/png">
+    <title> Sailors Medical Clinic</title>
+    <meta content="width=device-width, initial-scale=1.0" name="viewport">
+    <meta content="" name="keywords">
+    <meta content="" name="description">
+
+    <!-- Favicon -->
+    <link href="img/favicon.ico" rel="icon">
+
+    <!-- Google Web Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500&family=Roboto:wght@500;700;900&display=swap" rel="stylesheet"> 
+
+    <!-- Icon Font Stylesheet -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
+
+    <!-- Libraries Stylesheet -->
+    <link href="lib/animate/animate.min.css" rel="stylesheet">
+    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <link href="lib/tempusdominus/css/tempusdominus-bootstrap-4.min.css" rel="stylesheet" />
+
+    <!-- Customized Bootstrap Stylesheet -->
+    <link href="css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Template Stylesheet -->
+    <link href="css/style.css" rel="stylesheet">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" rel="stylesheet">
+
+</head>
+
+<body>
+    <!-- Spinner Start -->
+    <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
+        <div class="spinner-grow text-primary" style="width: 3rem; height: 3rem;" role="status">
+            <span class="sr-only">Loading...</span>
+        </div>
+    </div>
+    <!-- Spinner End -->
+
+
+<!-- Top Contact Bar + Navbar Wrapper (Sticky Together) -->
+<div class="sticky-top">
+    <!-- Top Contact Bar Start -->
+    <div class="bg-primary text-white py-2 px-4 d-flex justify-content-between align-items-center">
+        <div>
+            <i class="bi bi-telephone-fill me-2"></i> Emergency: 
+            <a href="tel:+911234567890" class="text-white fw-bold">+91 95614 50104</a>
+            &nbsp; | &nbsp;
+            <i class="bi bi-telephone me-2"></i> General Enquiry: 
+            <a href="tel:+9109876543210" class="text-white">+91 99672 95344</a>
+        </div>
+        <div>
+            <i class="bi bi-envelope-fill me-2"></i> 
+            <a href="mailto:info@sailorsclinic.com" class="text-white">info@sailorsclinic.com</a>
+        </div>
+    </div>
+    <!-- Top Contact Bar End -->
+
+    <!-- Navbar Start -->
+    <nav class="navbar navbar-expand-lg bg-white navbar-light p-0 wow fadeIn" data-wow-delay="0.1s">
+        <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+            <img src="img1/logo.png" alt="Clinic Logo" style="height: 60px; margin-right: 10px;">
+            <h1 class="m-0 text-primary">Sailors Medical Clinic</h1>
+        </a>
+
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+                <a href="index.html" class="nav-item nav-link active">Home</a>
+                <a href="about.html" class="nav-item nav-link">About</a>
+                <a href="service.html" class="nav-item nav-link">Service</a>
+                <a href="Facilities and Tools.html" class="nav-item nav-link">Facilities & Tools</a>
+                <a href="feature.html" class="nav-item nav-link">Features</a>
+                <a href="team.html" class="nav-item nav-link">Team</a>
+                <a href="contact.html" class="nav-item nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+    <!-- Navbar End -->
+</div>
+
+    <!-- Navbar Start -->
+    <!--<nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top p-0 wow fadeIn" data-wow-delay="0.1s">
+        <a href="index.html" class="navbar-brand d-flex align-items-center px-4 px-lg-5">
+  <img src="img1/logo.png" alt="Clinic Logo" style="height: 60px; margin-right: 10px;"> 
+  <h1 class="m-0 text-primary">Sailors Medical Clinic</h1>
+</a>
+
+        <button type="button" class="navbar-toggler me-4" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarCollapse">
+            <div class="navbar-nav ms-auto p-4 p-lg-0">
+                <a href="index.html" class="nav-item nav-link active">Home</a>
+                <a href="about.html" class="nav-item nav-link">About</a>
+                <a href="service.html" class="nav-item nav-link">Service</a>
+                <a href="Facilities and Tools.html" class="nav-item nav-link">Facilities & Tools</a>
+                <a href="feature.html" class="nav-item nav-link">Features</a>
+                <a href="team.html" class="nav-item nav-link">Team</a>
+                
+                <a href="contact.html" class="nav-item nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>-->
+    <!-- Navbar End -->
+
+
+<!-- Header Start -->
+<div class="container-fluid header bg-primary p-0 mb-5">
+  <div class="row g-0 align-items-stretch flex-column-reverse flex-lg-row" style="min-height: 550px;">
+    <!-- Text Section -->
+    <div class="col-lg-5 p-5 d-flex flex-column justify-content-center wow fadeIn" data-wow-delay="0.1s" style="background: #1b70f0;">
+  <h5 class="fs-5 text-white mb-4">
+    Sailor’s Medical Clinic, established in 2017 in CBD Belapur, Navi Mumbai, offers certified seafarer medical exams and advanced diagnostics including ECG, audiometry, spirometry, and fully automated lab services. Led by Dr. Amol More and Dr. Varsha More, the clinic ensures accurate reports, timely care, and a patient-friendly experience.
+  </h5>
+
+<div class="row g-4">
+        <div class="col-sm-6">
+          <div class="border-start border-light ps-4">
+            <h2 class="text-white mb-1">500+ sq. ft.</h2>
+            <p class="text-light mb-0">Total Facility Size</p>
+          </div>
+        </div>
+        <div class="col-sm-6">
+          <div class="border-start border-light ps-4">
+            <h2 class="text-white mb-1">Spacious Lobby & Reception</h2>
+            <p class="text-light mb-0">Comfortable Waiting Areas</p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Image Section -->
+    <div class="col-lg-7 p-0 wow fadeIn" data-wow-delay="0.5s">
+      <div class="owl-carousel header-carousel" style="height: 100%;">
+        <!-- Entrance -->
+     
+
+        
+
+        <!-- Reception -->
+        <div class="owl-carousel-item position-relative" style="height: 550px;">
+          <img class="img-fluid w-100 h-100" src="img1/RECEPTION1.jpg" alt="Reception" style="object-fit: contain;">
+        </div>
+
+        <!-- Entrance Lobby -->
+        <div class="owl-carousel-item position-relative" style="height: 550px;">
+          <img class="img-fluid w-100 h-100" src="img1/ENTRANCE LOBY.jpeg" alt="Entrance Lobby" style="object-fit: contain;">
+        </div>
+
+        <!-- Reception Lobby -->
+        <div class="owl-carousel-item position-relative" style="height: 550px;">
+          <img class="img-fluid w-100 h-100" src="img1/RECEPTION LOBY.jpeg" alt="Reception Lobby" style="object-fit: contain;">
+        </div>
+
+        <!-- ISO -->
+        <div class="owl-carousel-item position-relative" style="height: 550px;">
+          <img class="img-fluid w-100 h-100" src="img1/iso.jpeg" alt="ISO Certificate" style="object-fit: contain;">
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<!-- Header End -->
+
+
+
+
+
+
+   <!-- About Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="row g-5">
+            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s">
+                <div class="d-flex flex-column">
+                    <img class="img-fluid rounded w-100 align-self-end" src="img1/RECEPTION1.jpg" alt="">
+                    <img class="img-fluid rounded w-100 align-self-end" src="img1/DATA ENTRY DEPARTMENT.jpeg" alt="">
+                </div>
+            </div>
+            <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
+    <p class="d-inline-block border rounded-pill py-1 px-4">About Us</p>
+    <h1 class="mb-4">Dedicated Maritime & Diagnostic Healthcare Since 2017</h1>
+    <p>Sailor’s Medical Clinic, established in 2017, has become a trusted destination for seafarers and general patients seeking accurate and dependable diagnostic services. We specialize in a wide range of In-Vitro diagnostics, including Biochemistry, Immunology, Haematology, and Radiology, and have proudly served the maritime community and local residents for over five years.</p>
+    
+    <p>Under the leadership of <strong>Dr. Amol More</strong>, who brings over 6 years of expertise in conducting Seafarer Medical Examinations, and <strong>Dr. Varsha More</strong>, with more than 16 years of experience in clinical practice and patient management, our clinic has grown into a fully integrated medical facility.</p>
+
+    <p>Our team includes certified pathologists, ECG technicians, audiometry and spirometry specialists, and experienced laboratory staff. Together, we ensure that every patient receives accurate reports, timely diagnosis, and compassionate care.</p>
+    
+    <p>Located at <strong>CBD Belapur, Navi Mumbai</strong>, our 500 sq. ft. facility is equipped with modern diagnostic infrastructure and automated analyzers, enabling high-precision tests and efficient service delivery.</p>
+
+    <p><i class="far fa-check-circle text-primary me-3"></i>Comprehensive Seafarer Medical Examinations with Certification</p>
+    <p><i class="far fa-check-circle text-primary me-3"></i>Fully Automated Laboratory: Biochemistry, Immunology, and Haematology</p>
+    <p><i class="far fa-check-circle text-primary me-3"></i>Advanced Diagnostic Equipment: ECG, Spirometry, Audiometry, Vision Tests</p>
+    <p><i class="far fa-check-circle text-primary me-3"></i>Complete Health Screening: Drug & Alcohol Tests, Urine & Blood Investigations</p>
+    <p><i class="far fa-check-circle text-primary me-3"></i>Qualified Team of Doctors, Pathologists, and Medical Technicians</p>
+    <p><i class="far fa-check-circle text-primary me-3"></i>Efficient Office Admin Support for Seamless Patient Experience</p>
+    
+    <div class="d-flex flex-wrap gap-2 mt-3">
+        <a class="btn btn-primary rounded-pill py-3 px-5" href="#feature">Explore Features</a>
+        <a class="btn btn-outline-primary rounded-pill py-3 px-5" href="contact.html">Contact Us</a>
+    </div>
+</div>
+        </div>
+    </div>
+</div>
+<!-- About End -->
+
+<!-- Flag State Medicals & Certifications Start -->
+<div class="container-xxl py-5 bg-white">
+    <div class="container">
+        <div class="text-center mb-5">
+            <p class="d-inline-block border rounded-pill py-1 px-4">P&I Club Accreditation and Approvals For Sailors medical clinic </p>
+            <h2 class="fw-bold">Approved Medicals & Certifications</h2>
+            <p class="text-muted">Sailors Medical Clinic is certified to conduct internationally recognized medicals for seafarers under various maritime authorities and conventions.</p>
+        </div>
+        <div class="row g-4 justify-content-center">
+  <!-- Indian CDC (ILO) -->
+  <div class="col-lg-3 col-md-6">
+    <div class="team-item position-relative rounded overflow-hidden h-100">
+      <div class="overflow-hidden" style="height: 300px;">
+        <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/NMM.jpeg" alt="Indian CDC Medical">
+      </div>
+      <!--<div class="team-text bg-light text-center p-4">
+        <h5>Indian CDC (ILO)</h5>
+        <p class="text-primary">Seafarer Medical</p>
+        <p style="font-size: 14px; color: #003366;">Complies with ILO standards for Indian CDC issuance and renewal.</p>
+      </div>-->
+    </div>
+  </div>
+
+  <!-- MLC 2006 -->
+  <div class="col-lg-3 col-md-6">
+    <div class="team-item position-relative rounded overflow-hidden h-100">
+      <div class="overflow-hidden" style="height: 300px;">
+        <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/MLC.jpg" alt="MLC 2006 Medical">
+      </div>
+      <!--<div class="team-text bg-light text-center p-4">
+        <h5>MLC 2006 Medical</h5>
+        <p class="text-primary">Maritime Labour</p>
+        <p style="font-size: 14px; color: #003366;">Medical exam in compliance with Maritime Labour Convention standards.</p>
+      </div>-->
+    </div>
+  </div>
+
+  <!-- OGUK -->
+  <div class="col-lg-3 col-md-6">
+    <div class="team-item position-relative rounded overflow-hidden h-100">
+      <div class="overflow-hidden" style="height: 300px;">
+        <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/oil & gas uk.jpeg" alt="OGUK Medical">
+      </div>
+      <!--<div class="team-text bg-light text-center p-4">
+        <h5>UK Oil and Gas Medical</h5>
+        <p class="text-primary">OGUK Certification</p>
+        <p style="font-size: 14px; color: #003366;">Required for UK offshore oil and gas workers.</p>
+      </div>-->
+    </div>
+  </div>
+
+  <!-- Liberia -->
+  <div class="col-lg-3 col-md-6">
+    <div class="team-item position-relative rounded overflow-hidden h-100">
+      <div class="overflow-hidden" style="height: 300px;">
+        <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/Liberia (1).jpeg" alt="Liberia Medical">
+      </div>
+     <!-- <div class="team-text bg-light text-center p-4">
+        <h5>Liberian Flag Medical</h5>
+        <p class="text-primary">Flag State Medical</p>
+        <p style="font-size: 14px; color: #003366;">Medical certificate recognized by the Liberian maritime authority.</p>
+      </div>-->
+    </div>
+  </div>
+
+  <!-- Marshall Islands -->
+  <div class="col-lg-3 col-md-6">
+    <div class="team-item position-relative rounded overflow-hidden h-100">
+      <div class="overflow-hidden" style="height: 300px;">
+        <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/Marshall.jpeg" alt="Marshall Islands Medical">
+      </div>
+      <!--<div class="team-text bg-light text-center p-4">
+        <h5>Marshall Islands Medical</h5>
+        <p class="text-primary">Flag State Medical</p>
+        <p style="font-size: 14px; color: #003366;">Approved by the Marshall Islands maritime registry for seafarers.</p>
+      </div>-->
+    </div>
+  </div>
+
+  <!-- Panama -->
+  <div class="col-lg-3 col-md-6">
+    <div class="team-item position-relative rounded overflow-hidden h-100">
+      <div class="overflow-hidden" style="height: 300px;">
+        <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/panama.jpeg" alt="Panama Medical">
+      </div>
+      <!--<div class="team-text bg-light text-center p-4">
+        <h5>Panama Flag Medical</h5>
+        <p class="text-primary">Flag State Medical</p>
+        <p style="font-size: 14px; color: #003366;">Required for vessels registered under the Panama maritime authority.</p>
+      </div>-->
+    </div>
+  </div>
+
+  <!-- Malaysia -->
+  <div class="col-lg-3 col-md-6">
+    <div class="team-item position-relative rounded overflow-hidden h-100">
+      <div class="overflow-hidden" style="height: 300px;">
+        <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/malysia.jpeg" alt="Malaysia Medical">
+      </div>
+      <!--<div class="team-text bg-light text-center p-4">
+        <h5>Malaysian Flag Medical</h5>
+        <p class="text-primary">Flag State Medical</p>
+        <p style="font-size: 14px; color: #003366;">Conducted for vessels sailing under the Malaysian flag.</p>
+      </div>-->
+    </div>
+  </div>
+
+  <!-- Singapore -->
+  <div class="col-lg-3 col-md-6">
+    <div class="team-item position-relative rounded overflow-hidden h-100">
+      <div class="overflow-hidden" style="height: 300px;">
+        <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/MPA.jpeg" alt="Singapore Medical">
+      </div>
+      <!--<div class="team-text bg-light text-center p-4">
+        <h5>Singapore Flag Medical</h5>
+        <p class="text-primary">Flag State Medical</p>
+        <p style="font-size: 14px; color: #003366;">Recognized by the Singapore maritime authorities for seafarers.</p>
+      </div>-->
+    </div>
+  </div>
+
+  <!-- Malta -->
+  <div class="col-lg-3 col-md-6">
+    <div class="team-item position-relative rounded overflow-hidden h-100">
+      <div class="overflow-hidden" style="height: 300px;">
+        <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/Malta.jpeg" alt="Malta Medical">
+      </div>
+      <!--<div class="team-text bg-light text-center p-4">
+        <h5>Malta Flag Medical</h5>
+        <p class="text-primary">Flag State Medical</p>
+        <p style="font-size: 14px; color: #003366;">Meets Malta flag requirements for onboard employment.</p>
+      </div>-->
+    </div>
+  </div>
+</div>
+
+    </div>
+</div>
+<!-- Flag State Medicals & Certifications End -->
+
+
+
+          <!-- Service Start -->
+<div class="container-xxl py-5">
+    <div class="container">
+        <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+            <p class="d-inline-block border rounded-pill py-1 px-4">Services</p>
+            <h1>Health Care Solutions</h1>
+        </div>
+        <div class="row g-4">
+            <!-- Physical Examination -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                <div class="service-item bg-light rounded h-100 p-5">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-white rounded-circle mb-4" style="width: 65px; height: 65px;">
+                        <i class="fa fa-user-md text-primary fs-4"></i>
+                    </div>
+                    <h4 class="mb-3">Physical Examination</h4>
+                    <p class="mb-4">Complete physical examination by DG Shipping approved doctors.</p>
+                </div>
+            </div>
+
+          
+
+            <!-- ECG -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="service-item bg-light rounded h-100 p-5">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-white rounded-circle mb-4" style="width: 65px; height: 65px;">
+                        <i class="fa fa-heartbeat text-primary fs-4"></i>
+                    </div>
+                    <h4 class="mb-3">ECG</h4>
+                    <p class="mb-4">Electrocardiogram to assess heart rhythm and health.</p>
+                </div>
+            </div>
+
+            <!-- Audiometry -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
+                <div class="service-item bg-light rounded h-100 p-5">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-white rounded-circle mb-4" style="width: 65px; height: 65px;">
+                        <i class="fa fa-assistive-listening-systems text-primary fs-4"></i>
+                    </div>
+                    <h4 class="mb-3">Audiometry</h4>
+                    <p class="mb-4">Hearing test using calibrated, computer-based audiometers.</p>
+                </div>
+            </div>
+
+            <!-- Spirometry -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="service-item bg-light rounded h-100 p-5">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-white rounded-circle mb-4" style="width: 65px; height: 65px;">
+                        <i class="fa fa-lungs text-primary fs-4"></i>
+                    </div>
+                    <h4 class="mb-3">Spirometry</h4>
+                    <p class="mb-4">Test to evaluate lung function and detect respiratory issues.</p>
+                </div>
+            </div>
+
+            <!-- Drug & Alcohol Testing -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.6s">
+                <div class="service-item bg-light rounded h-100 p-5">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-white rounded-circle mb-4" style="width: 65px; height: 65px;">
+                        <i class="fa fa-flask text-primary fs-4"></i>
+                    </div>
+                    <h4 class="mb-3">Drug & Alcohol Testing</h4>
+                    <p class="mb-4">Urine tests for Morphine, Cocaine, Marijuana, Alcohol & more.</p>
+                </div>
+            </div>
+
+            
+
+            <!-- Eye Sight -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                <div class="service-item bg-light rounded h-100 p-5">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-white rounded-circle mb-4" style="width: 65px; height: 65px;">
+                        <i class="fa fa-eye text-primary fs-4"></i>
+                    </div>
+                    <h4 class="mb-3">Eye Sight Testing</h4>
+                    <p class="mb-4">Visual testing as per DGS Annexure V standards.</p>
+                </div>
+            </div>
+
+            <!-- Pathology -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.4s">
+                <div class="service-item bg-light rounded h-100 p-5">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-white rounded-circle mb-4" style="width: 65px; height: 65px;">
+                        <i class="fa fa-microscope text-primary fs-4"></i>
+                    </div>
+                    <h4 class="mb-3">Pathology Tests</h4>
+                    <p class="mb-4">CBC, ESR, Blood Group, Urine Routine, Biochemistry, Lipid Profile, HbA1C.</p>
+                </div>
+            </div>
+
+            <!-- Serological Tests -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="service-item bg-light rounded h-100 p-5">
+                    <div class="d-inline-flex align-items-center justify-content-center bg-white rounded-circle mb-4" style="width: 65px; height: 65px;">
+                        <i class="fa fa-vial text-primary fs-4"></i>
+                    </div>
+                    <h4 class="mb-3">Serological Tests</h4>
+                    <p class="mb-4">HIV, VDRL, Hepatitis A, B (HBsAg), C, Antigen & Antibody of Hepatitis B.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Service End -->
+
+
+    
+        <!-- Feature Start -->
+<div class="container-fluid bg-primary overflow-hidden my-5 px-lg-0" id="feature">
+    <div class="container feature px-lg-0">
+        <div class="row g-0 mx-lg-0">
+            <div class="col-lg-6 feature-text py-5 wow fadeIn" data-wow-delay="0.1s">
+                <div class="p-lg-5 ps-lg-0">
+                    <p class="d-inline-block border rounded-pill text-light py-1 px-4">Features</p>
+                    <h1 class="text-white mb-4">Why Choose Sailor’s Medical Clinic</h1>
+                    <p class="text-white mb-4 pb-2">Our 1000 sq. ft. facility in CBD Belapur, Navi Mumbai, is equipped with the latest diagnostic machines and managed by a team of medical professionals. We prioritize quality, patient satisfaction, and timely reporting.</p>
+                    <div class="row g-4">
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <div class="d-flex flex-shrink-0 align-items-center justify-content-center rounded-circle bg-light" style="width: 55px; height: 55px;">
+                                    <i class="fa fa-user-md text-primary"></i>
+                                </div>
+                                <div class="ms-4">
+                                    <p class="text-white mb-2">Experienced</p>
+                                    <h5 class="text-white mb-0">Doctors</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <div class="d-flex flex-shrink-0 align-items-center justify-content-center rounded-circle bg-light" style="width: 55px; height: 55px;">
+                                    <i class="fa fa-cogs text-primary"></i>
+                                </div>
+                                <div class="ms-4">
+                                    <p class="text-white mb-2">Advanced</p>
+                                    <h5 class="text-white mb-0">Diagnostics</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <div class="d-flex flex-shrink-0 align-items-center justify-content-center rounded-circle bg-light" style="width: 55px; height: 55px;">
+                                    <i class="fa fa-vials text-primary"></i>
+                                </div>
+                                <div class="ms-4">
+                                    <p class="text-white mb-2">Automated</p>
+                                    <h5 class="text-white mb-0">Testing Machines</h5>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-6">
+                            <div class="d-flex align-items-center">
+                                <div class="d-flex flex-shrink-0 align-items-center justify-content-center rounded-circle bg-light" style="width: 55px; height: 55px;">
+                                    <i class="fa fa-heartbeat text-primary"></i>
+                                </div>
+                                <div class="ms-4">
+                                    <p class="text-white mb-2">Total</p>
+                                    <h5 class="text-white mb-0">Patient Care</h5>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="col-lg-6 pe-lg-0 wow fadeIn" data-wow-delay="0.5s" style="min-height: 400px;">
+                <div class="position-relative h-100">
+                    <img class="position-absolute img-fluid w-100 h-100" src="img1/RECEPTION LOBY.jpeg" style="object-fit: cover;" alt="">
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Feature End -->
+
+
+    <!-- Team Start -->
+    <div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <p class="d-inline-block border rounded-pill py-1 px-4">Doctors</p>
+                <h1>Our Experienced Doctors</h1>
+            </div>
+            <div class="row g-4 justify-content-center">
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <div class="team-item position-relative rounded overflow-hidden h-100">
+                        <div class="overflow-hidden" style="height: 300px;">
+                            <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/Dr. Sanjay  Kanthe (2).jpeg" alt="">
+                        </div>
+                        <div class="team-text bg-light text-center p-4">
+                            <h5>Dr. Umesh B. Bilewar<br>MBBS, DDVL</h5>
+                            <p class="text-primary">Dermatologist</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
+                    <div class="team-item position-relative rounded overflow-hidden h-100">
+                        <div class="overflow-hidden" style="height: 300px;">
+                            <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/Dr. Bilewar.jpeg" alt="">
+                        </div>
+                        <div class="team-text bg-light text-center p-4">
+                            <h5>Dr. Sanjay Kanthe<br>MBBS, MD</h5>
+                            <p class="text-primary">General Medicine, Consultant Physician, Internal Medicine</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="team-item position-relative rounded overflow-hidden h-100">
+                        <div class="overflow-hidden" style="height: 300px;">
+                            <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/DR. varsha more.jpeg" alt="">
+                        </div>
+                        <div class="team-text bg-light text-center p-4">
+                            <h5>Dr. Varsha More</h5>
+                            <p class="text-primary">Department</p>
+                        </div>
+                    </div>
+                </div>
+                  <!-- Doctor 4 -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="team-item position-relative rounded overflow-hidden h-100">
+                    <div class="overflow-hidden" style="height: 300px;">
+                        <img class="img-fluid w-100 h-100 object-fit-cover" src="img1/Dr. More.jpeg" alt="">
+                    </div>
+                    <div class="team-text bg-light text-center p-4">
+                        <h5>Dr. Amol More</h5>
+                        <p class="text-primary">DG Approved Medical Examiner</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Doctor 4 -->
+            <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
+                <div class="team-item position-relative rounded overflow-hidden h-100">
+                    <div class="overflow-hidden" style="height: 300px;">
+                        <img class="img-fluid w-100 h-100 object-fit-cover" src="img1" alt="">
+                    </div>
+                    <div class="team-text bg-light text-center p-4">
+                        <h5>Team</h5>
+                        <p class="text-primary"></p>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </div>
+    </div>
+    
+    
+                <!--</div>
+                <div class="col-lg-3 col-md-6 wow fadeInUp" data-wow-delay="0.7s">
+                    <div class="team-item position-relative rounded overflow-hidden">
+                        <div class="overflow-hidden">
+                            <img class="img-fluid" src="img/team-4.jpg" alt="">
+                        </div>
+                        <div class="team-text bg-light text-center p-4">
+                            <h5>Doctor Name</h5>
+                            <p class="text-primary">Department</p>
+                            <div class="team-social text-center">
+                                <a class="btn btn-square" href=""><i class="fab fa-facebook-f"></i></a>
+                                <a class="btn btn-square" href=""><i class="fab fa-twitter"></i></a>
+                                <a class="btn btn-square" href=""><i class="fab fa-instagram"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>-->
+    <!-- Team End -->
+
+
+    <!-- Appointment Start -->
+    <!--<div class="container-xxl py-5">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.1s">
+                    <p class="d-inline-block border rounded-pill py-1 px-4">Appointment</p>
+                    <h1 class="mb-4">Make An Appointment To Visit Our Doctor</h1>
+                    <p class="mb-4">Tempor erat elitr rebum at clita. Diam dolor diam ipsum sit. Aliqu diam amet diam et eos. Clita erat ipsum et lorem et sit, sed stet lorem sit clita duo justo magna dolore erat amet</p>
+                    <div class="bg-light rounded d-flex align-items-center p-5 mb-4">
+                        <div class="d-flex flex-shrink-0 align-items-center justify-content-center rounded-circle bg-white" style="width: 55px; height: 55px;">
+                            <i class="fa fa-phone-alt text-primary"></i>
+                        </div>
+                        <div class="ms-4">
+                            <p class="mb-2">Call Us Now</p>
+                            <h5 class="mb-0">+012 345 6789</h5>
+                        </div>
+                    </div>
+                    <div class="bg-light rounded d-flex align-items-center p-5">
+                        <div class="d-flex flex-shrink-0 align-items-center justify-content-center rounded-circle bg-white" style="width: 55px; height: 55px;">
+                            <i class="fa fa-envelope-open text-primary"></i>
+                        </div>
+                        <div class="ms-4">
+                            <p class="mb-2">Mail Us Now</p>
+                            <h5 class="mb-0">info@example.com</h5>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-6 wow fadeInUp" data-wow-delay="0.5s">
+                    <div class="bg-light rounded h-100 d-flex align-items-center p-5">
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-12 col-sm-6">
+                                    <input type="text" class="form-control border-0" placeholder="Your Name" style="height: 55px;">
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <input type="email" class="form-control border-0" placeholder="Your Email" style="height: 55px;">
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <input type="text" class="form-control border-0" placeholder="Your Mobile" style="height: 55px;">
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <select class="form-select border-0" style="height: 55px;">
+                                        <option selected>Choose Doctor</option>
+                                        <option value="1">Doctor 1</option>
+                                        <option value="2">Doctor 2</option>
+                                        <option value="3">Doctor 3</option>
+                                    </select>
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <div class="date" id="date" data-target-input="nearest">
+                                        <input type="text"
+                                            class="form-control border-0 datetimepicker-input"
+                                            placeholder="Choose Date" data-target="#date" data-toggle="datetimepicker" style="height: 55px;">
+                                    </div>
+                                </div>
+                                <div class="col-12 col-sm-6">
+                                    <div class="time" id="time" data-target-input="nearest">
+                                        <input type="text"
+                                            class="form-control border-0 datetimepicker-input"
+                                            placeholder="Choose Date" data-target="#time" data-toggle="datetimepicker" style="height: 55px;">
+                                    </div>
+                                </div>
+                                <div class="col-12">
+                                    <textarea class="form-control border-0" rows="5" placeholder="Describe your problem"></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button class="btn btn-primary w-100 py-3" type="submit">Book Appointment</button>
+                                </div>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>-->
+    <!-- Appointment End -->
+
+
+    <!-- Testimonial Start -->
+    <!--<div class="container-xxl py-5">
+        <div class="container">
+            <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
+                <p class="d-inline-block border rounded-pill py-1 px-4">Testimonial</p>
+                <h1>What Say Our Patients!</h1>
+            </div>
+            <div class="owl-carousel testimonial-carousel wow fadeInUp" data-wow-delay="0.1s">
+                <div class="testimonial-item text-center">
+                    <img class="img-fluid bg-light rounded-circle p-2 mx-auto mb-4" src="img/testimonial-1.jpg" style="width: 100px; height: 100px;">
+                    <div class="testimonial-text rounded text-center p-4">
+                        <p>Clita clita tempor justo dolor ipsum amet kasd amet duo justo duo duo labore sed sed. Magna ut diam sit et amet stet eos sed clita erat magna elitr erat sit sit erat at rebum justo sea clita.</p>
+                        <h5 class="mb-1">Patient Name</h5>
+                        <span class="fst-italic">Profession</span>
+                    </div>
+                </div>
+                <div class="testimonial-item text-center">
+                    <img class="img-fluid bg-light rounded-circle p-2 mx-auto mb-4" src="img/testimonial-2.jpg" style="width: 100px; height: 100px;">
+                    <div class="testimonial-text rounded text-center p-4">
+                        <p>Clita clita tempor justo dolor ipsum amet kasd amet duo justo duo duo labore sed sed. Magna ut diam sit et amet stet eos sed clita erat magna elitr erat sit sit erat at rebum justo sea clita.</p>
+                        <h5 class="mb-1">Patient Name</h5>
+                        <span class="fst-italic">Profession</span>
+                    </div>
+                </div>
+                <div class="testimonial-item text-center">
+                    <img class="img-fluid bg-light rounded-circle p-2 mx-auto mb-4" src="img/testimonial-3.jpg" style="width: 100px; height: 100px;">
+                    <div class="testimonial-text rounded text-center p-4">
+                        <p>Clita clita tempor justo dolor ipsum amet kasd amet duo justo duo duo labore sed sed. Magna ut diam sit et amet stet eos sed clita erat magna elitr erat sit sit erat at rebum justo sea clita.</p>
+                        <h5 class="mb-1">Patient Name</h5>
+                        <span class="fst-italic">Profession</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>-->
+    <!-- Testimonial End -->
+
+
+<!-- Footer Start -->
+<div class="container-fluid bg-dark text-light footer mt-5 pt-5 wow fadeIn" data-wow-delay="0.1s">
+    <div class="container py-5">
+        <div class="row g-5 justify-content-center">
+            <div class="col-lg-3 col-md-6 text-center">
+                <h5 class="text-light mb-4">Address</h5>
+                <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>21, Punit Tower 1 ,Sector 11, Near Bank Of India Zonal Office CBD Belapur,Navi Mumbai 400614 Maharashtra India</p>
+                <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>+91 9561450104</p>
+                <p class="mb-2"><i class="fa fa-envelope me-3"></i>medical@sailorsmedicalclinic.com</p>
+                <div class="d-flex justify-content-center pt-2">
+                    <a class="btn btn-outline-light btn-social rounded-circle" href=""><i class="fab fa-twitter"></i></a>
+                    <a class="btn btn-outline-light btn-social rounded-circle" href=""><i class="fab fa-facebook-f"></i></a>
+                    <a class="btn btn-outline-light btn-social rounded-circle" href=""><i class="fab fa-youtube"></i></a>
+                    <a class="btn btn-outline-light btn-social rounded-circle" href=""><i class="fab fa-linkedin-in"></i></a>
+                </div>
+            </div>
+            <div class="col-lg-3 col-md-6 text-center">
+                <h5 class="text-light mb-4">Services</h5>
+                <a class="btn btn-link" href="service.html">Medical Examination</a>
+                <a class="btn btn-link" href="service.html">Audiometry</a>
+                <a class="btn btn-link" href="service.html">ECG & PFT</a>
+                <a class="btn btn-link" href="service.html">Drug & Alcohol Testing</a>
+                <a class="btn btn-link" href="service.html">Pathology Services</a>
+            </div>
+            <div class="col-lg-3 col-md-6 text-center">
+                <h5 class="text-light mb-4">Quick Links</h5>
+                <a class="btn btn-link" href="about.html">About Us</a>
+                <a class="btn btn-link" href="contact.html">Contact Us</a>
+                <a class="btn btn-link" href="service.html">Our Services</a>
+                <a class="btn btn-link" href="Facilities and Tools.html">Facilities & Tools</a>
+                <a class="btn btn-link" href="team.html">Team</a>
+            </div>
+        </div>
+    </div>
+    <div class="container">
+        <div class="copyright">
+            <div class="row">
+                <div class="col-md-6 text-center text-md-start mb-3 mb-md-0">
+                    &copy; <a class="border-bottom" href="#">Sailors Medical Clinic</a>, All Right Reserved.
+                </div>
+                <div class="col-md-6 text-center text-md-end">
+                    Designed By <a class="border-bottom" href="http://www.technoriya.com/">Technoriya!</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!-- Footer End -->
+
+
+
+    <!-- Back to Top -->
+    <a href="#" class="btn btn-lg btn-primary btn-lg-square rounded-circle back-to-top"><i class="bi bi-arrow-up"></i></a>
+
+
+    <!-- JavaScript Libraries -->
+    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="lib/wow/wow.min.js"></script>
+    <script src="lib/easing/easing.min.js"></script>
+    <script src="lib/waypoints/waypoints.min.js"></script>
+    <script src="lib/counterup/counterup.min.js"></script>
+    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <script src="lib/tempusdominus/js/moment.min.js"></script>
+    <script src="lib/tempusdominus/js/moment-timezone.min.js"></script>
+    <script src="lib/tempusdominus/js/tempusdominus-bootstrap-4.min.js"></script>
+
+    <!-- Template Javascript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>
